@@ -1,0 +1,20 @@
+EXPERIMENT 1 - OUTPUT
+========================================
+
+Test Case (i): Cartesian (x,y,z)=(10,15,20)
+Cylindrical coordinates [rho phi z] =
+   18.0278   56.3099   20.0000
+Spherical coordinates [r theta phi] =
+   26.9258   42.0311   56.3099
+
+Test Case (ii): Cylindrical (rho,phi,z)=(10,15,20)
+Cartesian coordinates [x y z] =
+   9.6593   2.5882   20.0000
+Spherical coordinates [r theta phi] =
+   22.3607   26.5651   15.0000
+
+Test Case (iii): Spherical (r,phi,theta)=(10,15,20)
+Cartesian coordinates [x y z] =
+   3.3037   0.8852   9.3969
+Cylindrical coordinates [rho phi z] =
+   3.4202   15.0000   9.3969

@@ -1,0 +1,7 @@
+EXPERIMENT 2 - OUTPUT
+========================================
+
+Electric field intensity E (V/m) =
+   4.4939e+15
+Electric flux density D (C/m^2) =
+   3.9789e+04

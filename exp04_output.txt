@@ -1,0 +1,14 @@
+EXPERIMENT 4 - OUTPUT
+========================================
+
+line:
+Linear charge density (C/m) =
+   5.0000e-06
+
+disk:
+Surface charge density (C/m^2) =
+   1.2732e-05
+
+sphere:
+Volume charge density (C/m^3) =
+   5.9683e-07

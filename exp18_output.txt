@@ -1,0 +1,17 @@
+EXPERIMENT 18 - OUTPUT
+========================================
+
+Test Case: n = 4
+Left half-power angle  = -23.51 degrees
+Right half-power angle = 23.51 degrees
+HPBW                   = 47.02 degrees
+
+Test Case: n = 6
+Left half-power angle  = -19.29 degrees
+Right half-power angle = 19.29 degrees
+HPBW                   = 38.57 degrees
+
+Test Case: n = 8
+Left half-power angle  = -16.74 degrees
+Right half-power angle = 16.74 degrees
+HPBW                   = 33.49 degrees

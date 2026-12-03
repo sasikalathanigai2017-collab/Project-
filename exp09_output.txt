@@ -1,0 +1,9 @@
+EXPERIMENT 9 - OUTPUT
+========================================
+
+Case 1: Relative permittivity from angles
+Relative permittivity of medium 2 = 2.1470
+
+Case 2: Comparison of electric fields
+Relative permittivity values =
+   2.0000   2.5000   2.0000

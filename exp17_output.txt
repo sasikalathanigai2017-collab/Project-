@@ -1,0 +1,17 @@
+EXPERIMENT 17 - OUTPUT
+========================================
+
+Test Case (1): f = 2.4 GHz, A = 0.01 m^2, efficiency = 0.85
+Wavelength            = 0.1250 m
+Linear antenna gain   = 6.836
+Antenna gain          = 8.35 dBi
+
+Test Case (2): f = 2.4 GHz, A = 0.01 m^2, efficiency = 0.7
+Wavelength            = 0.1250 m
+Linear antenna gain   = 5.630
+Antenna gain          = 7.50 dBi
+
+Test Case (3): f = 3 GHz, A = 0.01 m^2, efficiency = 0.85
+Wavelength            = 0.1000 m
+Linear antenna gain   = 10.681
+Antenna gain          = 10.29 dBi

@@ -1,0 +1,20 @@
+EXPERIMENT 14 - OUTPUT
+========================================
+
+Case 1: Air, Water, Glass
+Material      er       chi_e
+Air           1.0       0.0
+Water        80.0      79.0
+Glass         6.0       5.0
+
+Case 2: Silicon, Teflon, Paper
+Material      er     chi_e   P (C/m^2)
+Silicon      11.7      10.7     9.4738e-05
+Teflon        2.1       1.1     9.7394e-06
+Paper         3.0       2.0     1.7708e-05
+
+Case 3: Rubber, Oil, Plastic
+Material      er     chi_e   P (C/m^2)
+Rubber        3.5       2.5     2.2135e-05
+Oil           2.2       1.2     1.0625e-05
+Plastic       2.3       1.3     1.1510e-05

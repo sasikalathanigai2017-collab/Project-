@@ -1,0 +1,12 @@
+EXPERIMENT 7 - OUTPUT
+========================================
+
+Case 1: Isolated sphere
+Capacitance for R = 0.05 m, er = 1 : 5.563 pF
+
+Case 2: Concentric spheres
+Capacitance for R1 = 0.05 m, R2 = 0.15 m, er = 1 : 8.345 pF
+
+Case 3: Two dielectric regions
+Minimum capacitance = 27.816 pF (er1 = er2 = 1)
+Maximum capacitance = 139.078 pF (er1 = er2 = 5)

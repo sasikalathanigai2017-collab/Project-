@@ -1,0 +1,11 @@
+EXPERIMENT 8 - OUTPUT
+========================================
+
+Case 1: Inner radius
+C' for a = 1 mm, b = 10 mm, er = 2.5 : 60.40 pF/m
+
+Case 2: Outer radius
+C' for a = 1 mm, b = 10 mm, er = 3 : 72.48 pF/m
+
+Case 3: Relative permittivity
+C' for a = 1 mm, b = 10 mm, er = 2.5 : 60.40 pF/m

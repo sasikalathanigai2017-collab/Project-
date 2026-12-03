@@ -1,0 +1,25 @@
+EXPERIMENT 12 - OUTPUT
+========================================
+
+Case 1: Effect of distance
+r(m)   H(A/m)     B(T)        E(V/m)
+0.1      15.9155 2.0000e-05    3595.10
+1         1.5915 2.0000e-06     359.51
+5         0.3183 4.0000e-07      71.90
+10        0.1592 2.0000e-07      35.95
+
+Case 2: Effect of current at fixed distance
+Current (A)   H (A/m)  E (V/m)
+5              0.3979 8987.7
+10             0.7958 8987.7
+20             1.5915 8987.7
+30             2.3873 8987.7
+50             3.9789 8987.7
+
+Case 3: Illustrative voltage variation (lambda taken numerically equal to I - demonstration only)
+V (V)      E (V/m)    H (A/m)
+100        1.798e+11   1.5915
+300        5.393e+11   4.7746
+500        8.988e+11   7.9577
+700        1.258e+12   11.1408
+1000       1.798e+12   15.9155

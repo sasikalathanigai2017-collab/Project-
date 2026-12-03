@@ -1,0 +1,14 @@
+EXPERIMENT 6 - OUTPUT
+========================================
+
+Case 1: Air
+Capacitance varies from 0.8854 pF to 1.3281 pF
+
+Case 2: Glass
+Capacitance varies from 3.5416 pF to 6.1978 pF
+
+Case 3: Teflon
+Capacitance varies from 1.7708 pF to 2.2135 pF
+
+Case 4: Multiple dielectric layers
+Capacitance of multilayer dielectric capacitor = 3.8415e-12 F

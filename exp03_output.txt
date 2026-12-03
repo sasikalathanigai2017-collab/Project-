@@ -1,0 +1,10 @@
+EXPERIMENT 3 - OUTPUT
+========================================
+
+Test Case (i): Point charges
+Magnitude of electrostatic force (N) =
+    5.3926
+
+Test Case (ii): Parallel conductors
+Magnetic force per unit length (N/m) =
+   1.0000e-04

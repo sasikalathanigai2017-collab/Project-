@@ -1,0 +1,17 @@
+EXPERIMENT 19 - OUTPUT
+========================================
+
+Test Case (1): Pin = 100 W, Prad = 80 W
+Total efficiency       = 80.00 %
+Efficiency in dB       = -0.97 dB
+Power lost             = 20.00 W (20.00 %)
+
+Test Case (2): Pin = 100 W, Prad = 90 W
+Total efficiency       = 90.00 %
+Efficiency in dB       = -0.46 dB
+Power lost             = 10.00 W (10.00 %)
+
+Test Case (3): Pin = 120 W, Prad = 102 W
+Total efficiency       = 85.00 %
+Efficiency in dB       = -0.71 dB
+Power lost             = 18.00 W (15.00 %)

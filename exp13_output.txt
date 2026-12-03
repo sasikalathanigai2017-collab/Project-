@@ -1,0 +1,22 @@
+EXPERIMENT 13 - OUTPUT
+========================================
+
+Case 1: mur = 5, er = 5
+Intrinsic impedance = 376.73 Ohms
+Phase velocity = 5.996e+07 m/s
+
+Case 2: Vary relative permittivity (mur=1)
+er     eta(Ohms)  vp(m/s)
+1         376.73   2.998e+08
+2         266.39   2.120e+08
+4         188.37   1.499e+08
+6         153.80   1.224e+08
+8         133.20   1.060e+08
+
+Case 3: Vary relative permeability (er=2)
+mur    eta(Ohms)  vp(m/s)
+1         266.39   2.120e+08
+2         376.73   1.499e+08
+3         461.40   1.224e+08
+4         532.78   1.060e+08
+5         595.67   9.480e+07

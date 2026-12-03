@@ -1,0 +1,9 @@
+EXPERIMENT 5 - OUTPUT
+========================================
+
+Potential at Point 1 (V) =
+   4.3597e+07
+Potential at Point 2 (V) =
+   2.4480e+06
+Potential difference V1 - V2 (V) =
+   4.1149e+07

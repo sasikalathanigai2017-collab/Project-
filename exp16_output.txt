@@ -1,0 +1,12 @@
+EXPERIMENT 16 - OUTPUT
+========================================
+
+Case 1: Compare number of elements
+lambda = 0.03 m, d = 0.015 m
+
+Case 2: Compare element spacing
+lambda = 0.1250 m
+
+Case 3: Beam steering
+Progressive phase beta = -2.7207 rad
+Main beam found at theta = 30.0 degrees
